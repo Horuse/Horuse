@@ -1,9 +1,9 @@
-<p align="center">
+<p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kubernetes,docker,svelte,bun,nodejs,elysia,cloudflare,workers,cs,java,js,ts,prisma,postgres,redis,tailwind,tauri,webstorm" />
+    <img src="https://skillicons.dev/icons?i=ts,js,java,rust,cs,svelte,astro,react,tailwind,tauri,bun,nodejs,elysia,postgres,redis,prisma,docker,kubernetes,cloudflare,workers,webstorm,idea" />
   </a>
 </p>
 
-Open to work (freelance / part-time)
+Open to work
 
 Email: horuse.dev@gmail.com
